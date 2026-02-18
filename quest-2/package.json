@@ -1,0 +1,20 @@
+{
+  "name": "quest-2-pdf-merge",
+  "version": "1.0.0",
+  "description": "PDF generation and merging tool",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "pdf",
+    "merge",
+    "pdf-lib"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}

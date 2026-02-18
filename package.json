@@ -1,0 +1,17 @@
+{
+  "name": "junior-backend-quest",
+  "version": "1.0.0",
+  "description": "Technical test quests",
+  "private": true,
+  "workspaces": [
+    "quest-1",
+    "quest-2"
+  ],
+  "scripts": {
+    "quest-1": "npm start --workspace=quest-1",
+    "quest-2": "npm start --workspace=quest-2",
+    "install-all": "npm install"
+  },
+  "author": "",
+  "license": "MIT"
+}
