@@ -1,0 +1,26 @@
+{
+  "name": "quest-3-pdf-translate",
+  "version": "1.0.0",
+  "description": "PDF translation from Korean to English",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "generate": "node generate-korean-pdf.js",
+    "translate": "node translate-pdf.js",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "pdf",
+    "translate",
+    "korean",
+    "english"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^1.1.1",
+    "google-translate-api-x": "^10.7.1",
+    "pdf2json": "^3.1.4"
+  }
+}

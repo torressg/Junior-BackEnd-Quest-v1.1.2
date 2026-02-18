@@ -5,11 +5,13 @@
   "private": true,
   "workspaces": [
     "quest-1",
-    "quest-2"
+    "quest-2",
+    "quest-3"
   ],
   "scripts": {
     "quest-1": "npm start --workspace=quest-1",
     "quest-2": "npm start --workspace=quest-2",
+    "quest-3": "npm start --workspace=quest-3",
     "install-all": "npm install"
   },
   "author": "",
