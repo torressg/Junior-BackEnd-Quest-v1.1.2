@@ -112,7 +112,3 @@ Combines PDFs:
 - Loads input files
 - Copies all pages to new document
 - Saves merged result
-
-## License
-
-MIT

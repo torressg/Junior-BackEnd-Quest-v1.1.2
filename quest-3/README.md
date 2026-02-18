@@ -1,12 +1,12 @@
 # Quest 3: PDF Translation (Korean to English)
 
-Automated PDF translation system that extracts text, translates it using Google Translate, and creates a new translated PDF.
+Automated PDF translation system that reads Korean PDFs, translates text using Google Translate API, and generates a new translated PDF.
 
 ## Objective
 
-- Extract text from Korean PDF
-- Translate Korean text to English using Google Translate
-- Create new PDF with translated text
+- Read text from Korean PDF (korean.pdf)
+- Translate Korean text to English via Google Translate API
+- Create new PDF with translated text (translated.pdf)
 - Maintain document structure
 
 ## Installation
@@ -18,133 +18,106 @@ npm install
 
 ## Usage
 
-### Complete Workflow (One Command)
+Run the translation:
 
 ```bash
 npm start
 ```
 
-### Individual Steps
+## How It Works
 
-Generate Korean PDF:
-```bash
-npm run generate
-```
+1. **Read PDF**: Extracts all text from `korean.pdf` using pdf-parse
+2. **Translate**: Sends each line to Google Translate API (Korean → English)
+3. **Generate PDF**: Creates `translated.pdf` with English translations
+4. **Output**: Shows translation progress and statistics
 
-Translate PDF:
-```bash
-npm run translate
-```
-
-## Output
+## Output Example
 
 ```
-Quest 3: PDF Translation
+============================================================
+PDF Translation System: Korean → English
+============================================================
 
-Step 1: Generating Korean PDF...
+Reading PDF: korean.pdf...
+Found 21 lines of Korean text
 
-Created: korean.pdf
-Lines: 9
+Starting translation via Google Translate...
+Translating 1/21...
+Translating 2/21...
+...
+Translating 21/21...
 
-Step 2: Translating PDF...
-
-Extracting text from PDF...
-Extracted text successfully
-
-Translating text...
-
-Translations:
-  안녕하세요 -> Hello
-  저는 개발자입니다 -> I am a developer
-  이것은 테스트 문서입니다 -> This is a test document
-  PDF 번역 시스템 -> PDF translation system
-  한국어에서 영어로 -> Korean to English
-  자동 번역 기능 -> Automatic translation function
-  기술 테스트 과제 -> Technical test assignment
-  성공적인 구현 -> Successful implementation
-  감사합니다 -> Thank you
+Success: 21 | Failed: 0
 
 Creating translated PDF...
 
-Created: translated.pdf
-Translation complete!
+============================================================
+Translation Complete!
+============================================================
+Input:  korean.pdf
+Output: translated.pdf
+Lines translated: 21
+Total time: 15.43s
 ```
 
-## Files Generated
+## Files
 
 ```
 quest-3/
-├── korean.pdf        (Original Korean text)
-└── translated.pdf    (English translation)
+├── index.js           (Main translation script)
+├── korean.pdf         (Input: Korean text)
+└── translated.pdf     (Output: English translation)
 ```
 
-## Technical Details
+## Technical Stack
 
-### Libraries Used
+### Dependencies
 
-- **pdf-lib**: Create and manipulate PDFs
-- **pdf-parse**: Extract text from PDFs
-- **@vitalets/google-translate-api**: Google Translate (free, no API key needed)
+- **pdf-lib**: PDF creation and manipulation
+- **pdf-parse**: Text extraction from PDFs
+- **google-translate-api-x**: Google Translate API client (no API key needed)
 
 ### Process Flow
 
-1. **Generation**: Create sample Korean PDF with test text
-2. **Extraction**: Extract text using pdf-parse
-3. **Translation**: Translate each line via Google Translate API
-4. **Creation**: Generate new PDF with translated text
+```
+korean.pdf
+    ↓
+[pdf-parse] Extract text
+    ↓
+[google-translate-api-x] Translate Ko → En
+    ↓
+[pdf-lib] Generate new PDF
+    ↓
+translated.pdf
+```
 
-### Features
+## Features
 
-- Line-by-line translation
-- Maintains text structure
+- Automatic text extraction from PDF
+- Line-by-line translation with progress indicator
+- Rate limiting (500ms delay) to prevent API blocks
 - Error handling for failed translations
-- Rate limiting (100ms delay between translations)
 - Clean console output
-
-## Translation Pairs
-
-| Korean | English |
-|--------|---------|
-| 안녕하세요 | Hello |
-| 저는 개발자입니다 | I am a developer |
-| 이것은 테스트 문서입니다 | This is a test document |
-| PDF 번역 시스템 | PDF translation system |
-| 한국어에서 영어로 | Korean to English |
-| 자동 번역 기능 | Automatic translation function |
-| 기술 테스트 과제 | Technical test assignment |
-| 성공적인 구현 | Successful implementation |
-| 감사합니다 | Thank you |
+- Statistics (success/failure counts, execution time)
 
 ## Performance
 
-- Generation: ~10-20ms
-- Extraction: ~50-100ms
-- Translation: ~1-2s (depends on network)
-- PDF Creation: ~20-30ms
-- **Total**: ~2-3 seconds
+- Reading PDF: ~50-100ms
+- Translation: ~10-20s (depends on text amount and network)
+- PDF Creation: ~20-50ms
+- **Total**: ~10-30 seconds (varies with content length)
 
 ## Notes
 
-- Uses free Google Translate API (no authentication required)
+- Uses free Google Translate API via google-translate-api-x
+- No API key or authentication required
+- Network connection required
 - Translation quality depends on Google Translate service
-- Network connection required for translation
 - Rate limiting prevents API blocks
 
-## Code Structure
+## Error Handling
 
-### generate-korean-pdf.js
-Creates a sample Korean PDF with predefined text lines.
-
-### translate-pdf.js
-Main translation logic:
-- Extracts text from Korean PDF
-- Translates line by line
-- Creates new English PDF
-- Shows translation mappings
-
-### index.js
-Orchestrates the complete workflow.
-
-## License
-
-MIT
+- PDF read errors are caught and displayed
+- Failed translations show `[Translation failed]` message
+- Network issues are handled gracefully
+- Process exits with error code 1 on critical failures
