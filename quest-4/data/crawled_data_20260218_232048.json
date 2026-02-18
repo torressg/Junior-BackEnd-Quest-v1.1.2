@@ -1,0 +1,358 @@
+[
+  {
+    "url": "https://quotes.toscrape.com",
+    "title": "Quotes to Scrape",
+    "quotes": [
+      {
+        "text": "“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”",
+        "author": "Albert Einstein",
+        "tags": [
+          "change",
+          "deep-thoughts",
+          "thinking",
+          "world"
+        ],
+        "url": "https://quotes.toscrape.com",
+        "crawled_at": "2026-02-18T23:20:36.696675"
+      },
+      {
+        "text": "“It is our choices, Harry, that show what we truly are, far more than our abilities.”",
+        "author": "J.K. Rowling",
+        "tags": [
+          "abilities",
+          "choices"
+        ],
+        "url": "https://quotes.toscrape.com",
+        "crawled_at": "2026-02-18T23:20:36.696811"
+      },
+      {
+        "text": "“There are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.”",
+        "author": "Albert Einstein",
+        "tags": [
+          "inspirational",
+          "life",
+          "live",
+          "miracle",
+          "miracles"
+        ],
+        "url": "https://quotes.toscrape.com",
+        "crawled_at": "2026-02-18T23:20:36.696939"
+      },
+      {
+        "text": "“The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.”",
+        "author": "Jane Austen",
+        "tags": [
+          "aliteracy",
+          "books",
+          "classic",
+          "humor"
+        ],
+        "url": "https://quotes.toscrape.com",
+        "crawled_at": "2026-02-18T23:20:36.697044"
+      },
+      {
+        "text": "“Imperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.”",
+        "author": "Marilyn Monroe",
+        "tags": [
+          "be-yourself",
+          "inspirational"
+        ],
+        "url": "https://quotes.toscrape.com",
+        "crawled_at": "2026-02-18T23:20:36.697178"
+      },
+      {
+        "text": "“Try not to become a man of success. Rather become a man of value.”",
+        "author": "Albert Einstein",
+        "tags": [
+          "adulthood",
+          "success",
+          "value"
+        ],
+        "url": "https://quotes.toscrape.com",
+        "crawled_at": "2026-02-18T23:20:36.697288"
+      },
+      {
+        "text": "“It is better to be hated for what you are than to be loved for what you are not.”",
+        "author": "André Gide",
+        "tags": [
+          "life",
+          "love"
+        ],
+        "url": "https://quotes.toscrape.com",
+        "crawled_at": "2026-02-18T23:20:36.697385"
+      },
+      {
+        "text": "“I have not failed. I've just found 10,000 ways that won't work.”",
+        "author": "Thomas A. Edison",
+        "tags": [
+          "edison",
+          "failure",
+          "inspirational",
+          "paraphrased"
+        ],
+        "url": "https://quotes.toscrape.com",
+        "crawled_at": "2026-02-18T23:20:36.697496"
+      },
+      {
+        "text": "“A woman is like a tea bag; you never know how strong it is until it's in hot water.”",
+        "author": "Eleanor Roosevelt",
+        "tags": [
+          "misattributed-eleanor-roosevelt"
+        ],
+        "url": "https://quotes.toscrape.com",
+        "crawled_at": "2026-02-18T23:20:36.697602"
+      },
+      {
+        "text": "“A day without sunshine is like, you know, night.”",
+        "author": "Steve Martin",
+        "tags": [
+          "humor",
+          "obvious",
+          "simile"
+        ],
+        "url": "https://quotes.toscrape.com",
+        "crawled_at": "2026-02-18T23:20:36.697706"
+      }
+    ],
+    "crawled_at": "2026-02-18T23:20:36.697747"
+  },
+  {
+    "url": "https://quotes.toscrape.com/",
+    "title": "Quotes to Scrape",
+    "quotes": [
+      {
+        "text": "“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”",
+        "author": "Albert Einstein",
+        "tags": [
+          "change",
+          "deep-thoughts",
+          "thinking",
+          "world"
+        ],
+        "url": "https://quotes.toscrape.com/",
+        "crawled_at": "2026-02-18T23:20:37.861108"
+      },
+      {
+        "text": "“It is our choices, Harry, that show what we truly are, far more than our abilities.”",
+        "author": "J.K. Rowling",
+        "tags": [
+          "abilities",
+          "choices"
+        ],
+        "url": "https://quotes.toscrape.com/",
+        "crawled_at": "2026-02-18T23:20:37.861206"
+      },
+      {
+        "text": "“There are only two ways to live your life. One is as though nothing is a miracle. The other is as though everything is a miracle.”",
+        "author": "Albert Einstein",
+        "tags": [
+          "inspirational",
+          "life",
+          "live",
+          "miracle",
+          "miracles"
+        ],
+        "url": "https://quotes.toscrape.com/",
+        "crawled_at": "2026-02-18T23:20:37.861321"
+      },
+      {
+        "text": "“The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.”",
+        "author": "Jane Austen",
+        "tags": [
+          "aliteracy",
+          "books",
+          "classic",
+          "humor"
+        ],
+        "url": "https://quotes.toscrape.com/",
+        "crawled_at": "2026-02-18T23:20:37.861440"
+      },
+      {
+        "text": "“Imperfection is beauty, madness is genius and it's better to be absolutely ridiculous than absolutely boring.”",
+        "author": "Marilyn Monroe",
+        "tags": [
+          "be-yourself",
+          "inspirational"
+        ],
+        "url": "https://quotes.toscrape.com/",
+        "crawled_at": "2026-02-18T23:20:37.861555"
+      },
+      {
+        "text": "“Try not to become a man of success. Rather become a man of value.”",
+        "author": "Albert Einstein",
+        "tags": [
+          "adulthood",
+          "success",
+          "value"
+        ],
+        "url": "https://quotes.toscrape.com/",
+        "crawled_at": "2026-02-18T23:20:37.861670"
+      },
+      {
+        "text": "“It is better to be hated for what you are than to be loved for what you are not.”",
+        "author": "André Gide",
+        "tags": [
+          "life",
+          "love"
+        ],
+        "url": "https://quotes.toscrape.com/",
+        "crawled_at": "2026-02-18T23:20:37.861770"
+      },
+      {
+        "text": "“I have not failed. I've just found 10,000 ways that won't work.”",
+        "author": "Thomas A. Edison",
+        "tags": [
+          "edison",
+          "failure",
+          "inspirational",
+          "paraphrased"
+        ],
+        "url": "https://quotes.toscrape.com/",
+        "crawled_at": "2026-02-18T23:20:37.861881"
+      },
+      {
+        "text": "“A woman is like a tea bag; you never know how strong it is until it's in hot water.”",
+        "author": "Eleanor Roosevelt",
+        "tags": [
+          "misattributed-eleanor-roosevelt"
+        ],
+        "url": "https://quotes.toscrape.com/",
+        "crawled_at": "2026-02-18T23:20:37.861965"
+      },
+      {
+        "text": "“A day without sunshine is like, you know, night.”",
+        "author": "Steve Martin",
+        "tags": [
+          "humor",
+          "obvious",
+          "simile"
+        ],
+        "url": "https://quotes.toscrape.com/",
+        "crawled_at": "2026-02-18T23:20:37.862061"
+      }
+    ],
+    "crawled_at": "2026-02-18T23:20:37.862117"
+  },
+  {
+    "url": "https://quotes.toscrape.com/login",
+    "title": "Quotes to Scrape",
+    "quotes": [],
+    "crawled_at": "2026-02-18T23:20:39.013213"
+  },
+  {
+    "url": "https://quotes.toscrape.com/author/Albert-Einstein",
+    "title": "Quotes to Scrape",
+    "quotes": [],
+    "crawled_at": "2026-02-18T23:20:40.450474"
+  },
+  {
+    "url": "https://quotes.toscrape.com/tag/change/page/1/",
+    "title": "Quotes to Scrape",
+    "quotes": [
+      {
+        "text": "“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”",
+        "author": "Albert Einstein",
+        "tags": [
+          "change",
+          "deep-thoughts",
+          "thinking",
+          "world"
+        ],
+        "url": "https://quotes.toscrape.com/tag/change/page/1/",
+        "crawled_at": "2026-02-18T23:20:41.598251"
+      }
+    ],
+    "crawled_at": "2026-02-18T23:20:41.598395"
+  },
+  {
+    "url": "https://quotes.toscrape.com/tag/deep-thoughts/page/1/",
+    "title": "Quotes to Scrape",
+    "quotes": [
+      {
+        "text": "“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”",
+        "author": "Albert Einstein",
+        "tags": [
+          "change",
+          "deep-thoughts",
+          "thinking",
+          "world"
+        ],
+        "url": "https://quotes.toscrape.com/tag/deep-thoughts/page/1/",
+        "crawled_at": "2026-02-18T23:20:42.750079"
+      }
+    ],
+    "crawled_at": "2026-02-18T23:20:42.750130"
+  },
+  {
+    "url": "https://quotes.toscrape.com/tag/thinking/page/1/",
+    "title": "Quotes to Scrape",
+    "quotes": [
+      {
+        "text": "“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”",
+        "author": "Albert Einstein",
+        "tags": [
+          "change",
+          "deep-thoughts",
+          "thinking",
+          "world"
+        ],
+        "url": "https://quotes.toscrape.com/tag/thinking/page/1/",
+        "crawled_at": "2026-02-18T23:20:43.905404"
+      },
+      {
+        "text": "“The trouble with having an open mind, of course, is that people will insist on coming along and trying to put things in it.”",
+        "author": "Terry Pratchett",
+        "tags": [
+          "humor",
+          "open-mind",
+          "thinking"
+        ],
+        "url": "https://quotes.toscrape.com/tag/thinking/page/1/",
+        "crawled_at": "2026-02-18T23:20:43.905529"
+      }
+    ],
+    "crawled_at": "2026-02-18T23:20:43.905572"
+  },
+  {
+    "url": "https://quotes.toscrape.com/tag/world/page/1/",
+    "title": "Quotes to Scrape",
+    "quotes": [
+      {
+        "text": "“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”",
+        "author": "Albert Einstein",
+        "tags": [
+          "change",
+          "deep-thoughts",
+          "thinking",
+          "world"
+        ],
+        "url": "https://quotes.toscrape.com/tag/world/page/1/",
+        "crawled_at": "2026-02-18T23:20:45.061908"
+      }
+    ],
+    "crawled_at": "2026-02-18T23:20:45.061959"
+  },
+  {
+    "url": "https://quotes.toscrape.com/author/J-K-Rowling",
+    "title": "Quotes to Scrape",
+    "quotes": [],
+    "crawled_at": "2026-02-18T23:20:46.365619"
+  },
+  {
+    "url": "https://quotes.toscrape.com/tag/abilities/page/1/",
+    "title": "Quotes to Scrape",
+    "quotes": [
+      {
+        "text": "“It is our choices, Harry, that show what we truly are, far more than our abilities.”",
+        "author": "J.K. Rowling",
+        "tags": [
+          "abilities",
+          "choices"
+        ],
+        "url": "https://quotes.toscrape.com/tag/abilities/page/1/",
+        "crawled_at": "2026-02-18T23:20:47.516921"
+      }
+    ],
+    "crawled_at": "2026-02-18T23:20:47.516982"
+  }
+]

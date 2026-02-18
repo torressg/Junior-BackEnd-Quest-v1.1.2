@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  crawler:
+    build: .
+    container_name: web-crawler-quest4
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      - PYTHONUNBUFFERED=1
+
+    restart: "no"
+
+    network_mode: bridge
